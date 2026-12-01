@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "jane-app": {
+      "url": "https://api.universalmcp.app/mcp/jane-app"
+    },
+    "athenaone": {
+      "url": "https://api.universalmcp.app/mcp/athenaone"
+    },
+    "controlup-one": {
+      "url": "https://api.universalmcp.app/mcp/controlup-one"
+    }
+  }
+}

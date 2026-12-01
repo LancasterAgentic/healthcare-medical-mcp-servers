@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "jane-app": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/jane-app"
+    },
+    "athenaone": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/athenaone"
+    },
+    "controlup-one": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/controlup-one"
+    }
+  }
+}
