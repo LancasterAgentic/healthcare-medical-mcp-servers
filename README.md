@@ -20,6 +20,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Healthcare & Practice Operations by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/healthcare/](https://lancasteragentic.github.io/healthcare/) and live at [https://universalmcp.app/category/healthcare-and-clinical](https://universalmcp.app/category/healthcare-and-clinical):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Dental Practice Operations & Scheduling](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers/blob/main/industries/dental-practice-mcp-servers.md)** | 375 | [Docs Page](https://lancasteragentic.github.io/healthcare/dental-practice/) |
+| **[Veterinary Clinics & Animal Hospitals](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers/blob/main/industries/veterinary-clinics-mcp-servers.md)** | 1,687 | [Docs Page](https://lancasteragentic.github.io/healthcare/veterinary-clinics/) |
+| **[Optometry, Eyewear & Vision Clinics](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers/blob/main/industries/optometry-vision-care-mcp-servers.md)** | 193 | [Docs Page](https://lancasteragentic.github.io/healthcare/optometry-vision-care/) |
+| **[Physical Therapy, Rehab & Sports Medicine](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers/blob/main/industries/physical-therapy-rehab-mcp-servers.md)** | 170 | [Docs Page](https://lancasteragentic.github.io/healthcare/physical-therapy-rehab/) |
+| **[Behavioral Health & Counseling Operations](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers/blob/main/industries/behavioral-health-therapy-mcp-servers.md)** | 479 | [Docs Page](https://lancasteragentic.github.io/healthcare/behavioral-health-therapy/) |
+| **[Medical Billing & Revenue Cycle Analytics](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers/blob/main/industries/medical-billing-rcm-mcp-servers.md)** | 871 | [Docs Page](https://lancasteragentic.github.io/healthcare/medical-billing-rcm/) |
+| **[Clinic Operations & Appointment Scheduling](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers/blob/main/industries/practice-scheduling-operations-mcp-servers.md)** | 2,395 | [Docs Page](https://lancasteragentic.github.io/healthcare/practice-scheduling-operations/) |
+| **[Pharmacy, Diagnostics & Lab Operations](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers/blob/main/industries/pharmacy-lab-operations-mcp-servers.md)** | 565 | [Docs Page](https://lancasteragentic.github.io/healthcare/pharmacy-lab-operations/) |
+| **[Home Health & Senior Living Operations](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers/blob/main/industries/home-health-senior-care-mcp-servers.md)** | 517 | [Docs Page](https://lancasteragentic.github.io/healthcare/home-health-senior-care/) |
+| **[Medical Device, DME & Healthcare Supply](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers/blob/main/industries/medical-equipment-supply-mcp-servers.md)** | 470 | [Docs Page](https://lancasteragentic.github.io/healthcare/medical-equipment-supply/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Healthcare & Practice Operations Software Integrations
 
 | Software | Category | Description | Connect |
