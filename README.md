@@ -1,205 +1,85 @@
-# Free Healthcare & Medical MCP Servers for ChatGPT, Claude & AI Agents
+# Healthcare & Practice Operations MCP Servers for ChatGPT, Claude & Gemini (7,429 Software Tools)
 
-[![UniversalMCP MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
+[![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
-[![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free%20for%20Everyone-16a34a)](https://universalmcp.app)
+[![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-**Free Healthcare & Medical MCP Servers for ChatGPT, Claude & AI Agents: Connect 390 Healthcare & Medical Apps via Model Context Protocol.**
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **7,429 non-PHI scheduling, administrative, practice operations, and health-tech software (No HIPAA / No BAA)** over stateless remote Streamable HTTP MCP.
 
-Connect ChatGPT, Claude, Claude Code, Cursor, VS Code, Windsurf, and AI agents directly to **390 EHR/EMR, clinical workflows, medical billing, dental, behavioral health, telehealth, and practice management platforms** over stateless remote Streamable HTTP MCP. Powered by [UniversalMCP](https://universalmcp.app), every endpoint is **100% free for everyone** with view-only defaults, per-user/per-area permissions, and zero stored business records.
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,607** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Directory (16,893+ Apps):** [https://universalmcp.app](https://universalmcp.app)
-- **Flagship Multi-App Hub Endpoint:** `https://api.universalmcp.app/mcp`
-- **Dedicated Per-App Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
-- **Authentication:** OAuth 2.0 / 2.1 Dynamic Discovery (`/.well-known/oauth-protected-resource`) with bring-your-own credentials
-- **Pricing:** **100% free for everyone** (individuals and teams, unlimited apps, unlimited users, no credit card required)
+> **Important Compliance Notice (No HIPAA / No BAA):** Universal MCP is **not** HIPAA-compliant and **Lancaster Agentic LLC does not execute Business Associate Agreements (BAAs)** for the free Universal MCP service. Do **not** transmit Protected Health Information (PHI) or patient medical records through Universal MCP.
+
+- **Website & Full Catalog (120,607 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
+- **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
+- **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
 - **Machine-Readable Catalog:** [`catalog.json`](./catalog.json)
-- **Operator:** **Lancaster Agentic LLC** (`ops@universalmcp.app`)
+- **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
 
-## Browse All 390 Healthcare & Medical MCP Servers by Stack
+## Featured Healthcare & Practice Operations Software Integrations
 
-Every single healthcare & medical integration is organized into fast-loading Markdown tables inside [`stacks/`](./stacks/) so GitHub renders 100% of endpoints with zero truncation:
-
-| Micro-Category Stack | Apps | Top Recognizable Software | Endpoint Table |
-|---|---:|---|---|
-| **EHR, EMR & Medical Practice Management** | 195 | Jane App, athenaOne, ezyVet, AdvancedMD, Therap | [ehr-emr-and-practice-management.md](./stacks/ehr-emr-and-practice-management.md) |
-| **Healthcare & Clinical Platforms** | 195 | ControlUp ONE, Thousand Eyes for MPO and REO, Dash0, Redgate Monitor Enterprise, Homecare Homebase (HCHB) | [healthcare-and-clinical-platforms.md](./stacks/healthcare-and-clinical-platforms.md) |
-
----
-
-## Featured Healthcare & Medical MCP Servers (Quick Preview)
-
-| Software | Auth | Free MCP Endpoint | Official API Docs | Connect Free |
-|---|---|---|---|---|
-| **Jane App** | Bearer Token | `https://api.universalmcp.app/mcp/jane-app` | [Vendor Site](https://jane.app) | [Setup Guide](https://universalmcp.app/mcp/jane-app) |
-| **athenaOne** | Bearer Token | `https://api.universalmcp.app/mcp/athenaone` | [Vendor Site](https://www.athenahealth.com) | [Setup Guide](https://universalmcp.app/mcp/athenaone) |
-| **ControlUp ONE** | OAuth 2.0 | `https://api.universalmcp.app/mcp/controlup-one` | [API Docs](https://support.controlup.com/docs/is-controlup-for-you) | [Setup Guide](https://universalmcp.app/mcp/controlup-one) |
-| **ezyVet** | Bearer Token | `https://api.universalmcp.app/mcp/ezyvet` | [Vendor Site](https://www.ezyvet.com) | [Setup Guide](https://universalmcp.app/mcp/ezyvet) |
-| **Thousand Eyes for MPO and REO** | OAuth 2.0 | `https://api.universalmcp.app/mcp/thousand-eyes-for-mpo-and-reo` | [API Docs](https://catalogartifact.azureedge.net/publicartifacts/cisco.cisco_thousandeyes_mpo-1f87e5e2-bc87-4e46-831e-e08289d39e97/Artifacts/Documents/doc.pdf) | [Setup Guide](https://universalmcp.app/mcp/thousand-eyes-for-mpo-and-reo) |
-| **AdvancedMD** | Bearer Token | `https://api.universalmcp.app/mcp/advancedmd` | [Vendor Site](https://www.advancedmd.com) | [Setup Guide](https://universalmcp.app/mcp/advancedmd) |
-| **Therap** | API Key | `https://api.universalmcp.app/mcp/therap` | [API Docs](https://www.therapservices.net/partnerships-memberships/) | [Setup Guide](https://universalmcp.app/mcp/therap) |
-| **Dash0** | OAuth 2.0 | `https://api.universalmcp.app/mcp/dash0` | [API Docs](https://www.dash0.com/documentation) | [Setup Guide](https://universalmcp.app/mcp/dash0) |
-| **Redgate Monitor Enterprise** | OAuth 2.0 | `https://api.universalmcp.app/mcp/redgate-monitor-enterprise` | [API Docs](https://catalogartifact.azureedge.net/publicartifacts/redgatesoftwareltd1582042578263.redgate_flyway_enterprise-1945db1b-8f2b-4687-8236-e5440b84a394/Artifacts/Documents/1720701153-standardizing-migrations-across-teams-and-multiple-database-types-with-flyway.pdf) | [Setup Guide](https://universalmcp.app/mcp/redgate-monitor-enterprise) |
-| **Homecare Homebase (HCHB)** | Bearer Token | `https://api.universalmcp.app/mcp/homecare-homebase-hchb` | [Vendor Site](https://www.hchb.com) | [Setup Guide](https://universalmcp.app/mcp/homecare-homebase-hchb) |
-| **Dashlane audit logs** | OAuth 2.0 | `https://api.universalmcp.app/mcp/dashlane-audit-logs` | [API Docs](https://support.dashlane.com/) | [Setup Guide](https://universalmcp.app/mcp/dashlane-audit-logs) |
-| **Dentrix Ascend** | Bearer Token | `https://api.universalmcp.app/mcp/dentrix-ascend` | [Vendor Site](https://www.henryscheinone.com) | [Setup Guide](https://universalmcp.app/mcp/dentrix-ascend) |
-| **PointClickCare** | Bearer Token | `https://api.universalmcp.app/mcp/pointclickcare` | [API Docs](https://developer.pointclickcare.com/spa) | [Setup Guide](https://universalmcp.app/mcp/pointclickcare) |
-| **Thermo Fisher Scientific** | API Key | `https://api.universalmcp.app/mcp/thermo-fisher-scientific` | [API Docs](https://thermofisher.com) | [Setup Guide](https://universalmcp.app/mcp/thermo-fisher-scientific) |
-| **eClinicalWorks** | Bearer Token | `https://api.universalmcp.app/mcp/eclinicalworks` | [Vendor Site](https://www.eclinicalworks.com) | [Setup Guide](https://universalmcp.app/mcp/eclinicalworks) |
+| Software | Category | Description | Connect |
+|---|---|---|---|
+| [Epic EHR](https://universalmcp.app/mcp/epic) | Healthcare & Clinical | Healthcare & Clinical software (epic.com) | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/epic) |
+| [Open Dental](https://universalmcp.app/mcp/open-dental) | Healthcare & Clinical | Healthcare & Clinical software (opendental.com) | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/open-dental) |
+| [PointClickCare](https://universalmcp.app/mcp/pointclickcare) | Healthcare & Clinical | Query PointClickCare FHIR R4 resident/patient summaries, census rosters, care observa... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/pointclickcare) |
+| [Office Ally](https://universalmcp.app/mcp/office-ally) | Healthcare & Clinical | Verify patient insurance eligibility, check claim statuses, and query FHIR clinical e... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/office-ally) |
+| [CentralReach](https://universalmcp.app/mcp/centralreach) | Healthcare & Clinical | Query CentralReach ABA therapy schedules, clinician authorizations, and billing statu... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/centralreach) |
+| [Flywire](https://universalmcp.app/mcp/flywire) | Healthcare & Clinical | Track cross-border Flywire tuition, healthcare, and B2B payments, settlement statuses... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/flywire) |
+| [Spruce Health](https://universalmcp.app/mcp/spruce-health) | Healthcare & Clinical | Query Spruce Health patient conversations, clinic contact links, and secure care-team... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/spruce-health) |
+| [CareCloud](https://universalmcp.app/mcp/carecloud) | Healthcare & Clinical | Query CareCloud EHR appointments, patient demographics, and FHIR clinical summaries f... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/carecloud) |
+| [Heidi](https://universalmcp.app/mcp/heidi-ai-care-partner) | Healthcare & Clinical | Inspect Heidi Health clinical documentation sessions, templates, and team accounts fr... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/heidi-ai-care-partner) |
+| [HealthStream CloudCME & eeds](https://universalmcp.app/mcp/healthstream-cloudcme-eeds) | Healthcare & Clinical | Query clinician continuing education credits, accredited CME/CE activity rosters, att... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/healthstream-cloudcme-eeds) |
+| [Sentry](https://universalmcp.app/mcp/sentry) | Healthcare & Clinical | Application performance monitoring for developers & software teams to see errors clea... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/sentry) |
+| [F5](https://universalmcp.app/mcp/f5) | Healthcare & Clinical | Unified delivery & security for applications, APIs, & AI workloads across any infrast... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/f5) |
+| [OpenAI](https://universalmcp.app/mcp/openai) | Healthcare & Clinical | We believe our research will eventually lead to artificial general intelligence, a sy... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/openai) |
+| [Connecteam](https://universalmcp.app/mcp/connecteam) | Healthcare & Clinical | Connecteam is a software that offers an all-in-one employee management platform. The... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/connecteam) |
+| [ngrok](https://universalmcp.app/mcp/ngrok) | Healthcare & Clinical | ngrok is developer infrastructure that routes and secures traffic to your apps, APIs... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/ngrok) |
 
 ---
 
-## Quickstart Setup by AI Client
+## Browse All 7,429 Healthcare & Practice Operations MCP Servers (31 Shards)
 
-Connect the flagship hub (`https://api.universalmcp.app/mcp`) to reach all of your linked business apps at once, or paste any dedicated endpoint from [`stacks/`](./stacks/) (for example, `https://api.universalmcp.app/mcp/jane-app`).
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under [`stacks/`](./stacks/) so GitHub and search crawlers index 100% of endpoints without truncation:
 
-### ChatGPT
-
-1. Open **ChatGPT** and go to **Settings -> Apps & Connectors -> Create** (Developer Mode or Custom Connector).
-2. Enter `Jane App` (or `UniversalMCP`) as the name and paste `https://api.universalmcp.app/mcp/jane-app`.
-3. Select **OAuth** authentication, click **Create**, sign in to your UniversalMCP account, and click **Allow**.
-
-### Claude (Web & Desktop)
-
-1. Open **Claude** (`claude.ai` or Claude Desktop) and go to **Settings -> Connectors -> Add custom connector**.
-2. Name it `Jane App` (or `UniversalMCP`) and paste `https://api.universalmcp.app/mcp/jane-app`.
-3. Complete the OAuth 2.0 browser sign-in prompt to enable it across Claude web, desktop, and mobile.
-
-### Claude Code
-
-Run in your terminal (see [`examples/claude-code.sh`](./examples/claude-code.sh)):
-
-```bash
-claude mcp add --transport http jane-app https://api.universalmcp.app/mcp/jane-app
-```
-
-### Cursor
-
-Add to `~/.cursor/mcp.json` or `.cursor/mcp.json` (see [`examples/mcp.json`](./examples/mcp.json)):
-
-```json
-{
-  "mcpServers": {
-    "universalmcp": {
-      "url": "https://api.universalmcp.app/mcp"
-    },
-    "jane-app": {
-      "url": "https://api.universalmcp.app/mcp/jane-app"
-    },
-    "athenaone": {
-      "url": "https://api.universalmcp.app/mcp/athenaone"
-    },
-    "controlup-one": {
-      "url": "https://api.universalmcp.app/mcp/controlup-one"
-    }
-  }
-}
-```
-
-### VS Code (GitHub Copilot / MCP)
-
-Add to `.vscode/mcp.json` (see [`examples/vscode-mcp.json`](./examples/vscode-mcp.json)):
-
-```json
-{
-  "servers": {
-    "universalmcp": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp"
-    },
-    "jane-app": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/jane-app"
-    },
-    "athenaone": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/athenaone"
-    },
-    "controlup-one": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/controlup-one"
-    }
-  }
-}
-```
-
-### Windsurf
-
-Add to `~/.codeium/windsurf/mcp_config.json`:
-
-```json
-{
-  "mcpServers": {
-    "universalmcp": {
-      "serverUrl": "https://api.universalmcp.app/mcp"
-    }
-  }
-}
-```
+| Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
+|---|---:|---|---:|---|
+| **Part 001** | 244 | `&AI` to `ai71` | 60.5 KB | [Browse 244 Tools](./stacks/part-001.md) |
+| **Part 002** | 248 | `aichat.ie missed-call calculator` to `Appspace` | 60.4 KB | [Browse 248 Tools](./stacks/part-002.md) |
+| **Part 003** | 247 | `ApptSecure` to `AZAPI.ai` | 60.4 KB | [Browse 247 Tools](./stacks/part-003.md) |
+| **Part 004** | 248 | `AZoSensors` to `Browser Use Agents` | 60.4 KB | [Browse 248 Tools](./stacks/part-004.md) |
+| **Part 005** | 248 | `Browserbase` to `Charles Taylor` | 60.6 KB | [Browse 248 Tools](./stacks/part-005.md) |
+| **Part 006** | 245 | `CharmBillerPro` to `CloudSOE` | 60.5 KB | [Browse 245 Tools](./stacks/part-006.md) |
+| **Part 007** | 246 | `Cloudticity Oxygen, Managed Cloud for Healthcare` to `Curecasthealth` | 60.6 KB | [Browse 246 Tools](./stacks/part-007.md) |
+| **Part 008** | 244 | `CureIS UniSync` to `DermPRO` | 60.3 KB | [Browse 244 Tools](./stacks/part-008.md) |
+| **Part 009** | 246 | `DermUnbound` to `eClinical Solutions (eCS)` | 60.4 KB | [Browse 246 Tools](./stacks/part-009.md) |
+| **Part 010** | 247 | `eClinicalWorks` to `Expert Advice` | 60.5 KB | [Browse 247 Tools](./stacks/part-010.md) |
+| **Part 011** | 245 | `Expert Dynamics Group` to `GEA` | 60.4 KB | [Browse 245 Tools](./stacks/part-011.md) |
+| **Part 012** | 242 | `GeakMinds` to `HealthFlow` | 60.5 KB | [Browse 242 Tools](./stacks/part-012.md) |
+| **Part 013** | 248 | `HealthFlow Analytics` to `Imagicle` | 60.5 KB | [Browse 248 Tools](./stacks/part-013.md) |
+| **Part 014** | 245 | `ImagineOne` to `Johari Window Test` | 60.5 KB | [Browse 245 Tools](./stacks/part-014.md) |
+| **Part 015** | 248 | `JoHeR` to `leopard.ki` | 60.4 KB | [Browse 248 Tools](./stacks/part-015.md) |
+| **Part 016** | 247 | `LeoSoft` to `MedAuth` | 60.5 KB | [Browse 247 Tools](./stacks/part-016.md) |
+| **Part 017** | 246 | `MedBatch` to `MicroStaffer` | 60.4 KB | [Browse 246 Tools](./stacks/part-017.md) |
+| **Part 018** | 246 | `Microware OS-9` to `NeuralFrame` | 60.5 KB | [Browse 246 Tools](./stacks/part-018.md) |
+| **Part 019** | 249 | `NeuralSeek` to `OMNISENSE.AI` | 60.5 KB | [Browse 249 Tools](./stacks/part-019.md) |
+| **Part 020** | 249 | `Omnisphere` to `Parlon` | 60.4 KB | [Browse 249 Tools](./stacks/part-020.md) |
+| **Part 021** | 246 | `Parquet Power Tools` to `PortSys` | 60.6 KB | [Browse 246 Tools](./stacks/part-021.md) |
+| **Part 022** | 244 | `Portt has joined OneAdvanced` to `QuantumBytes` | 60.6 KB | [Browse 244 Tools](./stacks/part-022.md) |
+| **Part 023** | 245 | `QuerKey` to `RIWI` | 60.4 KB | [Browse 245 Tools](./stacks/part-023.md) |
+| **Part 024** | 246 | `Rixon Technology` to `SentryView` | 60.4 KB | [Browse 246 Tools](./stacks/part-024.md) |
+| **Part 025** | 243 | `Sepia` to `Software Inventors` | 60.5 KB | [Browse 243 Tools](./stacks/part-025.md) |
+| **Part 026** | 244 | `Software Sphere` to `Synectics` | 60.4 KB | [Browse 244 Tools](./stacks/part-026.md) |
+| **Part 027** | 244 | `synedra` to `ThoroughCare Home Health Software` | 60.4 KB | [Browse 244 Tools](./stacks/part-027.md) |
+| **Part 028** | 247 | `ThoroVet` to `UpLife` | 60.5 KB | [Browse 247 Tools](./stacks/part-028.md) |
+| **Part 029** | 245 | `upmedic` to `VoiceDrop` | 60.4 KB | [Browse 245 Tools](./stacks/part-029.md) |
+| **Part 030** | 249 | `Voiceform` to `Zayo.com` | 60.5 KB | [Browse 249 Tools](./stacks/part-030.md) |
+| **Part 031** | 48 | `Zayvro` to `Ænix` | 13.0 KB | [Browse 48 Tools](./stacks/part-031.md) |
 
 ---
 
-## Example AI Prompts
-
-- "Summarize today's clinic appointment schedule, no-show alerts, and unconfirmed patient intakes."
-- "List denied or pending insurance claims older than 30 days grouped by payer and denial reason."
-- "Audit unsigned clinical notes and pending lab follow-ups across providers this week."
-- "Pull referral turnaround times and patient portal response metrics by clinic location."
-
----
-
-## Security, Permissions & Pricing
-
-- **Zero stored business records:** UniversalMCP operates as a stateless pass-through MCP connector. Your credentials never appear in AI chat threads, and business records are never stored at rest or used to train AI models.
-- **View-only defaults & 1-click disconnect:** New connections start in view-only mode with a timestamped activity timeline and instant 1-click disconnect.
-- **Per-user, per-area permissions:** Share company connections safely with teammates while controlling exactly which software areas each user can view or update.
-- **100% free for everyone:** Free for individuals and teams (`$0/month`), unlimited apps, unlimited users, and no credit card required.
-
----
-
-## Full UniversalMCP Vertical Repository Network (16,893 Free MCP Servers)
-
-- **[`LancasterAgentic/universalmcp`](https://github.com/LancasterAgentic/universalmcp)** - Flagship UniversalMCP Hub & A-Z Directory (16,893 Apps)
-- **[`LancasterAgentic/openapi-to-mcp`](https://github.com/LancasterAgentic/openapi-to-mcp)** - Convert Any OpenAPI, Swagger, or REST API to Remote MCP
-
-| Vertical Repository | Apps | Focus |
-|---|---:|---|
-| [`LancasterAgentic/accounting-erp-mcp-servers`](https://github.com/LancasterAgentic/accounting-erp-mcp-servers) | 905 | Accounting & ERP |
-| [`LancasterAgentic/ai-automation-mcp-servers`](https://github.com/LancasterAgentic/ai-automation-mcp-servers) | 1,841 | AI & Automation |
-| [`LancasterAgentic/business-operations-mcp-servers`](https://github.com/LancasterAgentic/business-operations-mcp-servers) | 341 | Business Operations & Vertical SaaS |
-| [`LancasterAgentic/communications-productivity-mcp-servers`](https://github.com/LancasterAgentic/communications-productivity-mcp-servers) | 2,400 | Communications & Productivity |
-| [`LancasterAgentic/construction-real-estate-mcp-servers`](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers) | 186 | Construction & Real Estate |
-| [`LancasterAgentic/crm-sales-mcp-servers`](https://github.com/LancasterAgentic/crm-sales-mcp-servers) | 1,615 | CRM & Sales |
-| [`LancasterAgentic/customer-support-mcp-servers`](https://github.com/LancasterAgentic/customer-support-mcp-servers) | 333 | Customer Support & ITSM |
-| [`LancasterAgentic/data-analytics-bi-mcp-servers`](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers) | 963 | Data, Analytics & BI |
-| [`LancasterAgentic/devops-security-mcp-servers`](https://github.com/LancasterAgentic/devops-security-mcp-servers) | 1,943 | DevOps, Cloud & Security |
-| [`LancasterAgentic/ecommerce-mcp-servers`](https://github.com/LancasterAgentic/ecommerce-mcp-servers) | 626 | E-Commerce & Retail |
-| [`LancasterAgentic/education-lms-mcp-servers`](https://github.com/LancasterAgentic/education-lms-mcp-servers) | 266 | Education & LMS |
-| [`LancasterAgentic/field-service-mcp-servers`](https://github.com/LancasterAgentic/field-service-mcp-servers) | 395 | Field Service, Trades & Automotive |
-| [`LancasterAgentic/finance-fintech-mcp-servers`](https://github.com/LancasterAgentic/finance-fintech-mcp-servers) | 356 | Finance, FinTech & Insurance |
-| [`LancasterAgentic/healthcare-medical-mcp-servers`](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers) *(this repo)* | 390 | Healthcare & Medical |
-| [`LancasterAgentic/hospitality-events-mcp-servers`](https://github.com/LancasterAgentic/hospitality-events-mcp-servers) | 405 | Hospitality, Events & Leisure |
-| [`LancasterAgentic/hr-payroll-mcp-servers`](https://github.com/LancasterAgentic/hr-payroll-mcp-servers) | 644 | HR, Payroll & Recruiting |
-| [`LancasterAgentic/legal-compliance-mcp-servers`](https://github.com/LancasterAgentic/legal-compliance-mcp-servers) | 281 | Legal & Compliance |
-| [`LancasterAgentic/logistics-supply-chain-mcp-servers`](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers) | 196 | Logistics, Freight & Fleet |
-| [`LancasterAgentic/manufacturing-inventory-mcp-servers`](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers) | 561 | Manufacturing, Inventory & Wholesale |
-| [`LancasterAgentic/marketing-analytics-mcp-servers`](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers) | 1,533 | Marketing & Growth |
-| [`LancasterAgentic/nonprofit-mcp-servers`](https://github.com/LancasterAgentic/nonprofit-mcp-servers) | 153 | Nonprofit, Fundraising & Civic |
-| [`LancasterAgentic/project-management-mcp-servers`](https://github.com/LancasterAgentic/project-management-mcp-servers) | 560 | Project Management & Workspaces |
-
----
-
-## Links & Legal
-
-- **Homepage:** [https://universalmcp.app](https://universalmcp.app)
-- **Full 16,893+ App Directory:** [https://universalmcp.app/directory/](https://universalmcp.app/directory/)
-- **Official MCP Registry:** [app.universalmcp/hub](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
-- **Glama Connector Listing:** [glama.ai/mcp/connectors/app.universalmcp/hub](https://glama.ai/mcp/connectors/app.universalmcp/hub)
-- **Privacy Policy:** [https://universalmcp.app/privacy](https://universalmcp.app/privacy)
-- **Terms of Service:** [https://universalmcp.app/terms](https://universalmcp.app/terms)
-- **Contact:** `ops@universalmcp.app`
-
-Operated by **Lancaster Agentic LLC**. Licensed under the [MIT License](./LICENSE).
+*Operated by **Lancaster Agentic LLC**. Universal MCP is an independent platform and is not affiliated with third-party software vendors listed in this catalog.*
